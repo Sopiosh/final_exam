@@ -1,0 +1,7 @@
+{
+  "validUser": {
+    "email": "username@gmail.com",
+    "password": "Qwerty"
+  },
+  "invalidEmail": "mail"
+}
